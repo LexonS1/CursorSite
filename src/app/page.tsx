@@ -15,8 +15,8 @@ export default async function Home() {
 	return (
 		<Container size="sm" py="xl">
 			<Stack align="center" gap="lg" mt={100}>
-				<Title order={1}>Welcome</Title>
-				<Text c="dimmed">Sign in to get started</Text>
+				<Title order={1}>Welcome to TalentFlow</Title>
+				<Text c="dimmed">Sign in to manage your recruitment pipeline</Text>
 				<Anchor
 					href="/sign-in"
 					size="lg"

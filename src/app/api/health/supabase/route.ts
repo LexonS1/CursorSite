@@ -25,13 +25,10 @@ export async function GET() {
 			cache: "no-store",
 		});
 
-		const body = await res.text();
-
 		return NextResponse.json(
 			{
 				ok: res.ok,
 				status: res.status,
-				body,
 			},
 			{ status: res.ok ? 200 : 502 },
 		);

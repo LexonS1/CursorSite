@@ -13,12 +13,11 @@ const isProtectedRoute = createRouteMatcher(["/dashboard(.*)"]);
  * 3. Implement proper e2e auth testing (see: https://clerk.com/docs/testing/playwright)
  */
 export default clerkMiddleware(async (auth, req) => {
-	// Bypass auth in CI/test environments
-	if (process.env.CI || process.env.PLAYWRIGHT_TEST) {
-		return NextResponse.next();
-	}
-
+	// Only bypass auth for protected routes in CI/test environments
 	if (isProtectedRoute(req)) {
+		if (process.env.CI || process.env.PLAYWRIGHT_TEST) {
+			return NextResponse.next();
+		}
 		await auth.protect();
 	}
 });

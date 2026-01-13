@@ -3,8 +3,8 @@ import { ColorSchemeScript } from "@mantine/core";
 import { Providers } from "@/components/providers";
 
 export const metadata = {
-	title: "Next.js Boilerplate",
-	description: "Next.js with Clerk, Supabase, Mantine, and Sentry",
+	title: "TalentFlow",
+	description: "Recruitment and talent acquisition management platform",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
